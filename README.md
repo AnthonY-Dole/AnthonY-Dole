@@ -1,21 +1,22 @@
-![alt text](wavesTop.svg)
+<h1 align="center">Hi, I'm Anthony 👋</h1>
+<p align="center"><strong>Full-stack developer</strong> — I build web apps, CLIs and self-hosted tools that turn messy problems into simple, reliable software.</p>
 
-<h1 align="center">Hi👋</h1>
-<p align="center">
+---
 
+## 🚀 Projects
 
+- 🧹 **[Crible](https://github.com/AnthonY-Dole/Crible)** — Strict, fast CSV validation against a YAML contract, powered by DuckDB.
+- ☁️ **[Enar](https://github.com/AnthonY-Dole/Enar)** — Self-hosted web interface to connect and manage multiple cloud storage accounts in one place.
+- 📡 **[SideStore Tailscale Reflector](https://github.com/AnthonY-Dole/sidestore-tailscale-reflector)** — OpenWrt package to refresh SideStore apps over Tailscale without turning Tailscale off.
 
-### Contact ME
-<p align="center">
-	<a href="https://github.com/AnthonY-Dole"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GitHub"/></a>
-	<a href="https://www.linkedin.com/in/anthony-dole-798004203/"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn"/></a>
+## 🛠️ Stack
 
-</p>
+- **Languages** — Python · TypeScript · JavaScript · SQL
+- **Backend** — FastAPI · SQLAlchemy · Node.js
+- **Frontend** — React · Vite · Astro
+- **Data** — DuckDB · SQLite
+- **Ops** — Docker · Linux · CI/CD · Tailscale
 
-![alt text](waves.svg)
+## 📫 Contact
 
-
-<!---
-AnthonY-Dole/AnthonY-Dole is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[LinkedIn](https://www.linkedin.com/in/anthony-dole-798004203/)
