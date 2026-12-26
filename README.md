@@ -4,7 +4,7 @@
 ---
 
 ## 🚀My Last Projects
-
+- 🚆 **[Plan-B](https://github.com/AnthonY-Dole/Plan-B)** — MCP server + REST API for public transport in Île-de-France
 - 🧹 **[Crible](https://github.com/AnthonY-Dole/Crible)** — Strict, fast CSV validation against a YAML contract, powered by DuckDB.
 - ☁️ **[Enar](https://github.com/AnthonY-Dole/Enar)** — Self-hosted web interface to connect and manage multiple cloud storage accounts in one place.
 - 📡 **[SideStore Tailscale Reflector](https://github.com/AnthonY-Dole/sidestore-tailscale-reflector)** — OpenWrt package to refresh SideStore apps over Tailscale without turning Tailscale off.
